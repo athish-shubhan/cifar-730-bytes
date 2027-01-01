@@ -29,3 +29,9 @@ Designs and weights were chosen on the last 5,000 training images, where this pr
 `trainer.py` trains, `s1.py` compares designs, `s2.py` trains the two chosen ones, `polish.py` tunes single weights, `render.py` writes the program and `pick.py` scores candidates on held-out images. Training needs PyTorch and a Mac GPU. Results vary a little between runs.
 
 The training recipe and program layout are adapted from byte-sized-classifiers (MIT, see `LICENSE-byte-sized-classifiers`).
+
+## Credits
+
+- **[Camilo Pestana](https://github.com/elcronos/byte-sized-classifiers)** wrote the 733-byte net this one builds on, its training recipe and the scoring script.
+- **[Miles Cranmer](https://x.com/MilesCranmer/status/2137236204248764563)** had the original idea: a 154-byte program that reads handwritten digits.
+- **[smol-cifar](https://github.com/arkaung/smol-cifar)** is where Camilo's nets got the short way to unpack base-3 weights, which this program also uses.
